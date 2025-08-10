@@ -1,0 +1,17 @@
+.header {
+  background-color: #282c34;
+  color: rgb(231, 204, 214);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header nav a {
+  color: white;              
+  margin-left: 3rem;
+  text-decoration: none;
+}
+.header nav a:hover {
+  text-decoration: underline;
+}
